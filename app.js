@@ -215,6 +215,12 @@
       if (w.tagline) html += '<p class="game-tagline">' + esc(L(w.tagline)) + '</p>';
       if (w.desc) html += '<p class="game-desc">' + esc(L(w.desc)) + '</p>';
 
+      if (w.deviceBar) {
+        var tone = w.deviceTone === 'good' ? 'good' : 'warn';
+        var dIcon = tone === 'good' ? '✅' : '⚠️';
+        html += '<div class="device-bar ' + tone + '">' + dIcon + ' <strong>' + esc(L(UI.deviceLabel)) + '：</strong>' + esc(L(w.deviceBar)) + '</div>';
+      }
+
       if (w.pills && w.pills.length) {
         html += '<div class="pills">';
         for (var p = 0; p < w.pills.length; p++) {

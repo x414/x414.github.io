@@ -69,8 +69,8 @@ window.SITE_DATA = {
       en: 'Chris always has new ideas brewing. More web games and creative projects will be added here — stay tuned!'
     },
     footerNote: {
-      zh: '所有游戏都托管在云端，点开链接就能玩，手机、平板、电脑都支持。谢谢你的来访！',
-      en: 'All games are hosted online — click a link to play on phone, tablet, or computer. Thanks for stopping by!'
+      zh: '所有游戏都托管在云端，点开链接就能玩，不用下载安装。来玩之前记得看清每张卡片上的「推荐设备」提示哦！谢谢你的来访！',
+      en: 'All games are hosted online — click a link to play with no downloads. Please check the "Recommended Devices" note on each game card before playing. Thanks for visiting!'
     }
   },
 
@@ -88,13 +88,14 @@ window.SITE_DATA = {
     navAbout: { zh: '关于我', en: 'About' },
     worksTitle: { zh: '🎮 我的作品', en: '🎮 My Works' },
     worksSub: {
-      zh: '按创作顺序排列 · 点开链接直接开玩（已附完整分享码）',
-      en: 'In the order I built them · Click a link to play (direct links included)'
+      zh: '按创作顺序排列 · 点开链接直接开玩（请注意每张卡片的推荐设备提示）',
+      en: 'In the order I built them · Click to play (check the recommended device on each card)'
     },
     viewPoster: { zh: '🖼️ 宣传海报', en: '🖼️ Poster' },
     scanQr: { zh: '📱 扫码玩', en: '📱 QR Code' },
     playNow: { zh: '🚀 立即开玩', en: '🚀 Play Now' },
-    openInNewTab: { zh: '新窗口打开 · 手机电脑通用', en: 'Opens in a new tab · Works on all devices' },
+    openInNewTab: { zh: '新窗口打开 · 免下载免注册', en: 'Opens in a new tab · No download or sign-up needed' },
+    deviceLabel: { zh: '设备说明', en: 'Devices' },
     qrTitle: { zh: '手机扫一扫，直接开玩', en: 'Scan with Your Phone to Play' },
     qrHint: { zh: '用手机相机或微信扫一扫上面的二维码：', en: 'Open your phone camera and scan the code above:' },
     copyLink: { zh: '复制链接', en: 'Copy Link' },
@@ -136,9 +137,14 @@ window.SITE_DATA = {
         zh: '我自己做的一个方块世界！不但能撸树挖矿、盖房子打僵尸，还能带着亲卫军去村庄打仗，或者从一座 5×5 的小空岛一路打到末地打龙。',
         en: 'My very own blocky sandbox world! Chop trees, mine and build houses to survive zombie nights — or lead your royal guards into village battles, or fight all the way from a tiny 5×5 SkyBlock island to the End Dragon.'
       },
+      deviceTone: 'warn',
+      deviceBar: {
+        zh: '适合电脑、平板电脑玩；手机不推荐（屏幕太小、不好操作）',
+        en: 'Best on computer & tablet; not recommended on phones (screen too small)'
+      },
       pills: [
         { icon: '🕹️', zh: '网页版 · 不用下载', en: 'In Browser · No Download' },
-        { icon: '📱', zh: '手机电脑都能玩', en: 'Phone, Tablet & PC' },
+        { icon: '💻', zh: '电脑 / 平板都能玩', en: 'Computer & Tablet Ready' },
         { icon: '🎁', zh: '免费 · 不用注册', en: 'Free · No Sign-up' }
       ],
       features: [
@@ -149,7 +155,7 @@ window.SITE_DATA = {
       highlights: [
         { zh: '🐑 打羊掉羊毛 → 做床 → 晚上睡觉', en: '🐑 Wool from sheep → craft a bed → sleep at night' },
         { zh: '💬 首页留言板：能留言、能回复', en: '💬 Guestbook with replies on the home screen' },
-        { zh: '📱 手机优化过：按钮更大更好点', en: '📱 Mobile-optimized with big touch buttons' }
+        { zh: '⌨️ 电脑鼠标键盘操作，平板也能触屏玩', en: '⌨️ Keyboard & mouse on PC, touch controls on tablet' }
       ],
       keys: null
     },
@@ -176,6 +182,11 @@ window.SITE_DATA = {
       desc: {
         zh: '戴护目镜的小猫“哈基米”挑战举着盾牌和宝剑的“刀盾狗”！你可以调兵遣将用计谋，也能亲自上场出招，看看谁的战术更厉害。',
         en: 'Haki the goggle-wearing cat challenges a dog warrior with sword and shield! Command your army with clever stratagems or jump into battle yourself to unleash special moves.'
+      },
+      deviceTone: 'good',
+      deviceBar: {
+        zh: '手机、平板、电脑都能玩（手机有专门适配的大按钮）',
+        en: 'Works great on phones, tablets & computers (big touch buttons on mobile)'
       },
       pills: [
         { icon: '🗡️', zh: '106 件武器', en: '106 Weapons' },
@@ -222,10 +233,15 @@ window.SITE_DATA = {
         zh: '专为篮球迷做的 3D 赛季篮球游戏！选一支 CBA 球队，化身里勒或周琦上场打球，一路打进季后赛，把名字写上金银铜牌领奖台。',
         en: 'A 3D basketball season game made for hoops fans! Choose your CBA team, step onto the court as stars like Riller or Zhou Qi, battle through the season and win medals on the podium.'
       },
+      deviceTone: 'warn',
+      deviceBar: {
+        zh: '电脑、平板都能玩；手机支持不好、不好操作，不推荐用手机',
+        en: 'Works well on computers and tablets; poor support on phones — not recommended'
+      },
       pills: [
         { icon: '🏀', zh: '网页版 3D 篮球赛季游戏', en: 'Web 3D Basketball Season' },
         { icon: '📅', zh: '2026 赛季', en: '2026 Season' },
-        { icon: '⚡', zh: '免费玩 · 打开就能打', en: 'Free · Click & Play' }
+        { icon: '💻', zh: '电脑 / 平板都能玩', en: 'Computer & Tablet Ready' }
       ],
       features: [
         { icon: '🏟️', title: { zh: '3D 真球馆', en: 'Real 3D Arena' }, desc: { zh: '观众席、主席台、记分屏全都有', en: 'Crowds, benches and live scoreboards all included' } },
@@ -268,6 +284,8 @@ window.SITE_DATA = {
  *       tagline: { zh: '一句话吸引人介绍', en: 'One catchy sentence' },
  *       caption: { zh: '封面图下方小字说明', en: 'Small caption under the cover image' },
  *       desc: { zh: '详细一点的中英文介绍，写清亮点和玩法。', en: 'A short friendly description in English.' },
+ *       deviceTone: 'good', // 支持设备提示条颜色：'good'=绿色(全设备友好) 或 'warn'=黄色(仅部分设备支持)
+ *       deviceBar: { zh: '适合什么设备、不建议什么设备写清楚', en: 'Recommended and unsupported devices' },
  *       pills: [ { icon: '✨', zh: '亮点标签', en: 'Tag' } ],
  *       features: [
  *         { icon: '🔥', title: { zh: '特色 1', en: 'Feature 1' }, desc: { zh: '一句话解释', en: 'Short explanation' } }

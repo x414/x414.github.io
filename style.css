@@ -518,6 +518,27 @@ button { font-family: inherit; }
 .feat-title { font-size: 14.5px; font-weight: 800; color: #f8fafc; line-height: 1.35; }
 .feat-desc { font-size: 12.5px; color: var(--muted); line-height: 1.5; margin-top: 3px; }
 
+.device-bar {
+  margin: 0 0 14px;
+  padding: 10px 13px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.55;
+  font-weight: 600;
+}
+.device-bar.good {
+  background: rgba(52, 211, 153, 0.11);
+  border: 1px solid rgba(52, 211, 153, 0.38);
+  color: #d1fae5;
+}
+.device-bar.good strong { color: #6ee7b7; }
+.device-bar.warn {
+  background: rgba(251, 191, 36, 0.11);
+  border: 1px solid rgba(251, 191, 36, 0.4);
+  color: #fef3c7;
+}
+.device-bar.warn strong { color: #fcd34d; }
+
 .highlights { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .hl-chip {
   padding: 5px 10px;
