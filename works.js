@@ -96,7 +96,7 @@ window.SITE_DATA = {
     playNow: { zh: '🚀 立即开玩', en: '🚀 Play Now' },
     openInNewTab: { zh: '新窗口打开 · 免下载免注册', en: 'Opens in a new tab · No download or sign-up needed' },
     deviceLabel: { zh: '设备说明', en: 'Devices' },
-    avatarAlt: { zh: 'Chris 的手绘肖像插画头像（24 号紫色队服）', en: "Painted portrait avatar of Chris in purple #24 jersey" },
+    avatarAlt: { zh: 'Chris 的像素风篮球头像（24 号紫色队服）', en: "Pixel-art basketball avatar of Chris in purple #24 jersey" },
     qrTitle: { zh: '手机扫一扫，直接开玩', en: 'Scan with Your Phone to Play' },
     qrHint: { zh: '用手机相机或微信扫一扫上面的二维码：', en: 'Open your phone camera and scan the code above:' },
     copyLink: { zh: '复制链接', en: 'Copy Link' },
