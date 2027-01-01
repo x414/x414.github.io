@@ -96,6 +96,12 @@
       ? 'Chris 的作品集 · 9 岁男孩的网页游戏世界'
       : "Chris's Works · Web Games by a 9-Year-Old Creator";
 
+    var altNodes = document.querySelectorAll('[data-t-alt]');
+    for (var j = 0; j < altNodes.length; j++) {
+      var av = resolvePath(altNodes[j].getAttribute('data-t-alt'));
+      if (av !== null) altNodes[j].setAttribute('alt', av);
+    }
+
     var metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
       metaDesc.setAttribute('content', lang === 'zh'

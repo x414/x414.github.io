@@ -663,13 +663,13 @@ button { font-family: inherit; }
   align-items: center;
 }
 .avatar-wrap {
-  width: 180px;
-  height: 180px;
+  width: 196px;
+  height: 196px;
   margin: 0 auto;
   border-radius: 50%;
-  padding: 5px;
+  padding: 4px;
   background: conic-gradient(from 120deg, #4ade80, #38bdf8, #fb923c, #fbbf24, #4ade80);
-  box-shadow: 0 0 36px rgba(110, 231, 183, 0.22);
+  box-shadow: 0 0 36px rgba(110, 231, 183, 0.28);
 }
 .avatar-inner {
   width: 100%; height: 100%;
@@ -678,6 +678,7 @@ button { font-family: inherit; }
   background: #132036;
 }
 .avatar-inner svg { display: block; width: 100%; height: 100%; }
+.avatar-img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
 .about-bio { color: #dbe4f0; font-size: 15.5px; line-height: 1.85; margin: 0 0 16px; }
 
