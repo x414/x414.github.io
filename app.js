@@ -246,9 +246,12 @@
       html += renderKeys(w);
 
       html += '<div class="card-cta">' +
-        '<a class="btn btn-play" href="' + esc(w.url) + '" target="_blank" rel="noopener noreferrer">' + esc(L(UI.playNow)) + '</a>' +
-        '<div class="cta-side"><span class="cta-domain">' + esc(shortUrl(w.url)) + '</span>' +
-        '<div class="cta-note">' + esc(L(UI.openInNewTab)) + '</div></div>' +
+        '<div class="cta-top">' +
+          '<a class="btn btn-play" href="' + esc(w.url) + '" target="_blank" rel="noopener noreferrer">' + esc(L(UI.playNow)) + '</a>' +
+          '<button type="button" class="btn-copy-url" data-copy="' + esc(w.url) + '">' + esc(L(UI.copyLink)) + '</button>' +
+        '</div>' +
+        '<a class="cta-fullurl" href="' + esc(w.url) + '" target="_blank" rel="noopener noreferrer">' + esc(w.url) + '</a>' +
+        '<div class="cta-note">' + esc(L(UI.openInNewTab)) + '</div>' +
         '</div>';
 
       html += '</div></div></article>';
