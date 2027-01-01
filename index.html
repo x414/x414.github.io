@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Chris 的作品集 · 9 岁男孩的网页游戏世界</title>
+  <meta name="description" content="来自北京的 9 岁男孩 Chris 的个人作品集：我的世界网页版、哈基米大战刀盾狗、我的 CBA 5v5 —— 用 AI 创作，打开网页就能免费玩！">
+  <meta name="author" content="Chris">
+  <meta name="theme-color" content="#0b1120">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Open Graph / 社交分享卡片 -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Chris 的作品集 · Chris's Web Games">
+  <meta property="og:description" content="9 岁男孩 Chris 用 AI 做的网页游戏：我的世界网页版、哈基米大战刀盾狗、我的 CBA 5v5。点开即玩，完全免费！">
+  <meta property="og:url" content="https://x414.github.io/">
+  <meta property="og:image" content="https://x414.github.io/assets/og-banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="alternate icon" type="image/png" href="./favicon-64.png">
+  <link rel="apple-touch-icon" href="./favicon.png">
+  <link rel="stylesheet" href="./style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Chris's Works",
+    "alternateName": "Chris 的作品集",
+    "url": "https://x414.github.io/",
+    "author": { "@type": "Person", "name": "Chris" },
+    "hasPart": [
+      { "@type": "VideoGame", "name": "我的世界 · 网页版 / Minecraft Web", "url": "https://mycraft-web.app.workbuddy.host/?sharecode=4FW2CYKNUH", "playMode": "SinglePlayer" },
+      { "@type": "VideoGame", "name": "哈基米大战刀盾狗 / Haki vs. Shield Dog", "url": "https://haki-vs-dog.app.workbuddy.host/?sharecode=T2WTTWB5LR", "playMode": ["SinglePlayer", "MultiPlayer"] },
+      { "@type": "VideoGame", "name": "我的 CBA 5v5 / My CBA 5v5", "url": "https://my-cba-5v5.app.workbuddy.host/?sharecode=HZKXH2DZQO", "playMode": "SinglePlayer" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#works">Skip to games / 跳到游戏</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Chris's Works">
+        <img class="brand-icon" src="./favicon.svg" alt="" width="38" height="38">
+        <span data-t="ui.brand">Chris 的作品集</span>
+      </a>
+      <div class="header-right">
+        <nav class="nav-links" aria-label="页面导航">
+          <a href="#works" data-t="ui.navWorks">作品</a>
+          <a href="#about" data-t="ui.navAbout">关于我</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="语言切换 Language">
+          <button type="button" id="btnLangZh" class="lang-btn active" aria-pressed="true">中文</button>
+          <button type="button" id="btnLangEn" class="lang-btn" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 首屏 -->
+    <section class="hero" aria-label="个人介绍 Hero">
+      <div>
+        <span class="glow-pill" data-t="profile.heroBadge">🏀 北京 · 9 岁男孩 · 用 AI 做游戏</span>
+        <h1>
+          <span data-t="profile.heroTitleA">我用 AI 做了</span><br>
+          <span class="hl-mint" data-t="profile.heroTitleB">三款网页游戏</span>
+        </h1>
+        <p class="hero-sub" data-t="profile.heroSub">AI 创作 · 网页即玩 · 完全免费不用注册</p>
+        <p class="hero-desc" data-t="profile.heroDesc">你好！我是 Chris。我喜欢把脑子里奇奇怪怪的想法做成真正能玩的游戏：有方块搭建的世界、小猫和刀盾狗的战斗，还有 3D 篮球馆！</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#works" data-t="profile.heroBtnWorks">🎮 看看我的游戏</a>
+          <a class="btn btn-ghost" href="#about" data-t="profile.heroBtnAbout">👋 认识一下 Chris</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="游戏截图预览">
+        <!-- 海报1同款篮球装饰 -->
+        <svg class="deco-ball" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="#fb923c" stroke="#7c2d12" stroke-width="3"/>
+          <path d="M32 2v60M2 32h60M10 10c14 12 14 32 0 44M54 10C40 22 40 42 54 54" fill="none" stroke="#7c2d12" stroke-width="3"/>
+        </svg>
+        <div class="deco-px" style="left:-8px;top:36%;width:20px;height:20px;background:#a855f7;box-shadow:22px 0 0 #7c3aed,44px 0 0 rgba(236,72,153,.7)"></div>
+        <div class="deco-px" style="right:6%;bottom:2%;width:16px;height:16px;background:#38bdf8;box-shadow:0 -18px 0 rgba(56,189,248,.6)"></div>
+        <div id="heroCollage" class="hero-collage">
+          <a class="float-card fc-1" href="#work-mycraft-web">
+            <img src="./assets/covers/mc.jpg" alt="我的世界网页版" width="960" height="540">
+            <span class="fc-tag pos-tl">01 · 我的世界</span>
+          </a>
+          <a class="float-card fc-2" href="#work-haki-vs-dog">
+            <img src="./assets/covers/haki.jpg" alt="哈基米大战刀盾狗" width="960" height="540">
+            <span class="fc-tag pos-tr">02 · 哈基米大战刀盾狗</span>
+          </a>
+          <a class="float-card fc-3" href="#work-my-cba-5v5">
+            <img src="./assets/covers/cba.jpg" alt="我的 CBA 5v5" width="960" height="540">
+            <span class="fc-tag pos-bl">03 · 我的 CBA 5v5</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 作品列表 -->
+    <section class="section" id="works">
+      <h2 class="sec-title" data-t="ui.worksTitle">🎮 我的作品</h2>
+      <p class="sec-sub" data-t="ui.worksSub">按创作顺序排列 · 点开链接直接开玩（已附完整分享码）</p>
+      <div id="categoryBar" class="filter-bar" hidden></div>
+      <div id="worksList" class="works-list"></div>
+
+      <div class="coming-card">
+        <span class="coming-tag" data-t="ui.comingTag">敬请期待</span>
+        <h3 class="coming-title" data-t="profile.moreTitle">下一个作品正在路上…</h3>
+        <p class="coming-desc" data-t="profile.moreDesc">Chris 还在不断冒出新点子，这里以后会放上更多网页游戏和小作品，欢迎常来看看！</p>
+      </div>
+    </section>
+
+    <!-- 关于 Chris -->
+    <section class="section" id="about">
+      <h2 class="sec-title" data-t="profile.aboutTitle">关于 Chris</h2>
+      <p class="sec-sub" data-t="profile.aboutSub">爱打球、爱骑车、爱捣鼓游戏的北京男孩</p>
+      <div class="about-card">
+        <div class="about-top">
+          <div class="avatar-wrap" aria-hidden="true">
+            <div class="avatar-inner">
+              <!-- 篮球少年卡通头像：发带 + 橙色 9 号球衣 + 篮球 -->
+              <svg viewBox="0 0 180 180">
+                <circle cx="90" cy="90" r="90" fill="#132036"/>
+                <circle cx="34" cy="36" r="2.5" fill="#6ee7b7"/>
+                <circle cx="146" cy="30" r="3" fill="#fbbf24"/>
+                <circle cx="154" cy="74" r="2" fill="#38bdf8"/>
+                <circle cx="24" cy="92" r="2" fill="#fbbf24"/>
+                <!-- 身体与球衣 -->
+                <path d="M36 176c2-32 22-48 54-48s52 16 54 48z" fill="#f97316"/>
+                <path d="M62 130l8 14 20 10 20-10 8-14" fill="none" stroke="#fff7ed" stroke-width="4" stroke-linecap="round"/>
+                <text x="90" y="170" text-anchor="middle" font-size="28" font-weight="900" fill="#ffffff" font-family="Arial,sans-serif">9</text>
+                <!-- 脖子 -->
+                <rect x="78" y="110" width="24" height="22" rx="8" fill="#f5c99b"/>
+                <!-- 耳朵 -->
+                <circle cx="46" cy="88" r="10" fill="#f5c99b"/>
+                <circle cx="134" cy="88" r="10" fill="#f5c99b"/>
+                <!-- 脸 -->
+                <circle cx="90" cy="84" r="44" fill="#ffd6ae"/>
+                <!-- 头发 -->
+                <path d="M45 78c-2-32 20-48 45-48s47 16 45 48c-6-16-18-24-34-24-14 0-22-6-30-2-10 5-18 12-26 26z" fill="#1e293b"/>
+                <!-- 橙色运动发带 -->
+                <rect x="46" y="52" width="88" height="11" rx="5.5" fill="#fb923c"/>
+                <!-- 腮红 -->
+                <ellipse cx="64" cy="98" rx="8" ry="4.5" fill="#fb923c" opacity="0.45"/>
+                <ellipse cx="116" cy="98" rx="8" ry="4.5" fill="#fb923c" opacity="0.45"/>
+                <!-- 眼睛 -->
+                <circle cx="74" cy="85" r="5.5" fill="#1e293b"/>
+                <circle cx="106" cy="85" r="5.5" fill="#1e293b"/>
+                <circle cx="76" cy="83" r="1.8" fill="#ffffff"/>
+                <circle cx="108" cy="83" r="1.8" fill="#ffffff"/>
+                <!-- 笑容 -->
+                <path d="M76 105q14 12 28 0" fill="none" stroke="#7c2d12" stroke-width="4" stroke-linecap="round"/>
+                <!-- 篮球 -->
+                <circle cx="146" cy="146" r="25" fill="#fb923c" stroke="#9a3412" stroke-width="3"/>
+                <path d="M146 121v50M121 146h50M129 129c10 9 10 25 0 34M163 129c-10 9-10 25 0 34" fill="none" stroke="#9a3412" stroke-width="2.5"/>
+              </svg>
+            </div>
+          </div>
+          <div>
+            <p class="about-bio" id="aboutBio"></p>
+            <div class="hobby-chips" id="hobbyChips"></div>
+          </div>
+        </div>
+        <div class="stats-grid" id="statsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 禁用 JS 时也能看到所有游戏并点击开玩（中英文双语兜底） -->
+    <noscript>
+      <div class="noscript-box">
+        <strong>游戏直达 / Play Directly（无需 JavaScript）</strong>
+        <ul>
+          <li><a href="https://mycraft-web.app.workbuddy.host/?sharecode=4FW2CYKNUH">01 · 我的世界网页版 / Minecraft Web</a> — 生存、创造、空岛三种模式 / Survival, Creative &amp; SkyBlock</li>
+          <li><a href="https://haki-vs-dog.app.workbuddy.host/?sharecode=T2WTTWB5LR">02 · 哈基米大战刀盾狗 / Haki vs. Shield Dog</a> — 106 件武器、双人对战 / 106 weapons, 2-player battle</li>
+          <li><a href="https://my-cba-5v5.app.workbuddy.host/?sharecode=HZKXH2DZQO">03 · 我的 CBA 5v5 / My CBA 5v5</a> — 20 支球队 3D 篮球赛季 / 20 teams in 3D basketball season</li>
+        </ul>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div data-t="profile.footerNote">所有游戏都托管在云端，点开链接就能玩，手机、平板、电脑都支持。谢谢你的来访！</div>
+      <div class="footer-links">
+        <button type="button" id="shareSiteBtn" class="footer-link-btn" data-t="ui.shareSite">🔗 分享这个网站</button>
+        <a class="footer-link-btn" href="https://github.com/x414" target="_blank" rel="noopener noreferrer">GitHub · @x414</a>
+      </div>
+      <div>© <span id="year">2027</span> Chris · <span data-t="ui.madeBy">用好奇心和 AI 做出来 · 托管于 GitHub Pages</span></div>
+      <div class="footer-meta">x414.github.io</div>
+    </div>
+  </footer>
+
+  <!-- 通用弹窗：二维码 / 宣传海报 -->
+  <div id="modalBackdrop" class="modal-backdrop" hidden>
+    <div id="modalBox" class="modal-box" role="dialog" aria-modal="true">
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./works.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
